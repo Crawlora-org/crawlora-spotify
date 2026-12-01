@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-spotify"
   spec.version = Crawlora::Spotify::VERSION
   spec.summary = "Spotify API client for Crawlora (38 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Spotify API. Covers search, tracks, albums, artists, playlists, profiles, audiobooks, charts, and podcast shows and episodes across 38 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Spotify API. Access search, tracks, albums, artists, playlists, profiles, audiobooks, charts, and podcast shows and episodes. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
